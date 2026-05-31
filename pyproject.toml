@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fixzed"
+version = "1.0.1"
+description = "Local-first AI code reviewer — detailed reviews, no servers required."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "fixzed contributors" }]
+keywords = ["code-review", "cli", "ollama", "local-llm", "developer-tools"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+  "typer>=0.12.0",
+  "rich>=13.7.0",
+  "httpx>=0.27.0",
+  "pyyaml>=6.0",
+  "gitpython>=3.1.40",
+  "pathspec>=0.12.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.4.0"]
+
+[project.scripts]
+fixzed = "fixzed.cli:run"
+
+[project.urls]
+Homepage = "https://github.com/mary-nikzad/fixzed"
+Repository = "https://github.com/mary-nikzad/fixzed"
+Issues = "https://github.com/mary-nikzad/fixzed/issues"
+Documentation = "https://github.com/mary-nikzad/fixzed#readme"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fixzed"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/fixzed", "README.md", "LICENSE"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
