@@ -14,5 +14,8 @@ pip install -U pip build twine -q
 python -m build
 echo ""
 echo "Built dist/. Upload with:"
-echo "  twine upload --repository testpypi dist/*   # optional test"
+echo "  export TWINE_USERNAME=__token__"
+echo "  export TWINE_PASSWORD=pypi-XXXX   # from https://pypi.org/manage/account/token/"
 echo "  twine upload dist/*"
+echo ""
+echo "Or: twine upload dist/*   (prompts for token)"

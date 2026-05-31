@@ -1,5 +1,6 @@
 # fixzed
 
+[![GitHub](https://img.shields.io/github/stars/mary-nikzad/fixzed?style=social)](https://github.com/mary-nikzad/fixzed)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Ollama](https://img.shields.io/badge/Ollama-local-green.svg)](https://ollama.com)
